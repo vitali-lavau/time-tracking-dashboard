@@ -1,0 +1,57 @@
+@use "sass:math";
+
+// Colors
+$color-white: oklch(1 0 0);
+$color-black: oklch(0 0 0);
+$color-navy-200: oklch(0.8261 0.0885 280.74);
+$color-navy-800: oklch(0.3763 0.1092 275.86);
+$color-navy-900: oklch(0.2666 0.0787 275.7);
+$color-navy-950: oklch(0.1907 0.0335 269.84);
+$color-orange-300: oklch(0.756 0.1507 39.18);
+$color-purple-500: oklch(0.6021 0.1228 277.76);
+$color-purple-600: oklch(0.5222 0.2334 278.99);
+$color-purple-700: oklch(0.5034 0.2227 295.06);
+$color-blue-300: oklch(0.7649 0.1112 222.96);
+$color-pink-400: oklch(0.6997 0.1958 12.2);
+$color-green-400: oklch(0.7632 0.1601 154.12);
+$color-yellow-300: oklch(0.8461 0.134 87.91);
+$color-grey-200: oklch(0.8822 0 0);
+
+// Base
+$base-font: 16px;
+$font-family: "Rubik", sans-serif;
+$leading: 1.2;
+$background-color: $color-white;
+
+// Spacing
+$spacing-0: math.div(0px, $base-font) * 1rem;
+$spacing-100: math.div(8px, $base-font) * 1rem;
+$spacing-200: math.div(16px, $base-font) * 1rem;
+$spacing-300: math.div(24px, $base-font) * 1rem;
+$spacing-400: math.div(32px, $base-font) * 1rem;
+$spacing-500: math.div(40px, $base-font) * 1rem;
+
+:root {
+  --color-white: #{$color-white};
+  --color-black: #{$color-black};
+  --color-navy-200: #{$color-navy-200};
+  --color-navy-800: #{$color-navy-800};
+  --color-navy-900: #{$color-navy-900};
+  --color-navy-950: #{$color-navy-950};
+  --color-orange-300: #{$color-orange-300};
+  --color-purple-500: #{$color-purple-500};
+  --color-purple-600: #{$color-purple-600};
+  --color-purple-700: #{$color-purple-700};
+  --color-blue-300: #{$color-blue-300};
+  --color-pink-400: #{$color-pink-400};
+  --color-green-400: #{$color-green-400};
+  --color-yellow-300: #{$color-yellow-300};
+  --color-grey-200: #{$color-grey-200};
+
+  --spacing-0: #{$spacing-0};
+  --spacing-100: #{$spacing-100};
+  --spacing-200: #{$spacing-200};
+  --spacing-300: #{$spacing-300};
+  --spacing-400: #{$spacing-400};
+  --spacing-500: #{$spacing-500};
+}

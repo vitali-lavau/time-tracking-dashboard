@@ -1,0 +1,111 @@
+@use "variables" as *;
+@use "functions" as *;
+@use "mixins" as *;
+
+.activity-card {
+  @include flex-col;
+  border-radius: to-rem(15) to-rem(15) to-rem(20) to-rem(20);
+
+  &__head {
+    position: relative;
+    height: to-rem(38);
+    overflow: hidden;
+    z-index: 1;
+  }
+
+  &__img {
+    position: absolute;
+    top: to-rem(-10);
+    right: to-rem(17);
+    width: to-rem(78);
+    height: to-rem(78);
+    z-index: -1;
+  }
+
+  &__body {
+    flex: 1;
+    @include flex-col($x: $spacing-100);
+    padding: $spacing-300;
+    border-radius: to-rem(15);
+    background-color: $color-navy-900;
+  }
+
+  &__info {
+    @include flex-row($y: space-between, $z: center);
+  }
+
+  &__title {
+    @include text-preset-5;
+    color: $color-white;
+  }
+
+  &__dots {
+    width: to-rem(21);
+    height: to-rem(5);
+    flex-shrink: 0;
+  }
+
+  &__data {
+    @include flex-row($y: space-between, $z: center);
+  }
+
+  &__value {
+    @include text-preset-3;
+    color: $color-white;
+  }
+
+  &__time {
+    @include text-preset-6;
+    color: $color-navy-200;
+  }
+
+  &--work {
+    background-color: $color-orange-300;
+  }
+
+  &--play {
+    background-color: $color-blue-300;
+  }
+
+  &--study {
+    background-color: $color-pink-400;
+  }
+
+  &--exercise {
+    background-color: $color-green-400;
+  }
+
+  &--social {
+    background-color: $color-purple-700;
+  }
+
+  &--self {
+    background-color: $color-yellow-300;
+  }
+
+  @media (min-width: to-rem(768)) {
+
+    &__head {
+      height: to-rem(33);
+    }
+
+    &__data {
+      @include flex-col($x: $spacing-100);
+    }
+
+    &__value {
+      @include text-preset-1;
+    }
+  }
+
+  @media (min-width: to-rem(1024)) {
+    &__head {
+      height: to-rem(45);
+    }
+
+    &__body {
+      padding: $spacing-400;
+      gap: $spacing-300;
+    }
+  }
+}

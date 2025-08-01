@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon-32x32.png">
+  <title>Frontend Mentor | Time tracking dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+<main class="app">
+  <section class="dashboard">
+    <article class="profile-card">
+      <div class="profile-card__head">
+        <div class="profile-card__avatar">
+          <img src="./img/image-jeremy.png" alt="Profile Image">
+        </div>
+
+        <div class="profile-card__inner">
+          <p class="profile-card__desc">Report for</p>
+          <h1 class="profile-card__title">Jeremy Robson</h1>
+        </div>
+      </div>
+
+      <div class="profile-card__body">
+        <ul class="profile-card__list">
+          <li class="profile-card__list-item js-profile-card-btn" data-type="Daily">Daily</li>
+          <li class="profile-card__list-item js-profile-card-btn" data-type="Weekly">Weekly</li>
+          <li class="profile-card__list-item js-profile-card-btn" data-type="Monthly">Monthly</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="activity-card activity-card--work js-activity-card" data-card="Work">
+      <div class="activity-card__head">
+        <img src="./img/icons/icon-work.svg" alt="Icon Work" class="activity-card__img">
+      </div>
+
+      <div class="activity-card__body">
+        <div class="activity-card__info">
+          <h2 class="activity-card__title">Work</h2>
+          <img src="./img/icons/icon-ellipsis.svg" alt="Ellipsis" class="activity-card__dots">
+        </div>
+
+        <div class="activity-card__data">
+          <p class="activity-card__value"><span></span>hrs</p>
+          <div class="activity-card__time">Last Week - <span></span>hrs</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="activity-card activity-card--play js-activity-card" data-card="Play">
+      <div class="activity-card__head">
+        <img src="./img/icons/icon-play.svg" alt="Icon Play" class="activity-card__img">
+      </div>
+
+      <div class="activity-card__body">
+        <div class="activity-card__info">
+          <h2 class="activity-card__title">Play</h2>
+          <img src="./img/icons/icon-ellipsis.svg" alt="Ellipsis" class="activity-card__dots">
+        </div>
+
+        <div class="activity-card__data">
+          <p class="activity-card__value"><span></span>hrs</p>
+          <div class="activity-card__time">Last Week - <span></span>hrs</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="activity-card activity-card--study js-activity-card" data-card="Study">
+      <div class="activity-card__head">
+        <img src="./img/icons/icon-study.svg" alt="Icon Study" class="activity-card__img">
+      </div>
+
+      <div class="activity-card__body">
+        <div class="activity-card__info">
+          <h2 class="activity-card__title">Study</h2>
+          <img src="./img/icons/icon-ellipsis.svg" alt="Ellipsis" class="activity-card__dots">
+        </div>
+
+        <div class="activity-card__data">
+          <p class="activity-card__value"><span></span>hrs</p>
+          <div class="activity-card__time">Last Week - <span></span>hrs</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="activity-card activity-card--exercise js-activity-card" data-card="Exercise">
+      <div class="activity-card__head">
+        <img src="./img/icons/icon-exercise.svg" alt="Icon Exercise" class="activity-card__img">
+      </div>
+
+      <div class="activity-card__body">
+        <div class="activity-card__info">
+          <h2 class="activity-card__title">Exercise</h2>
+          <img src="./img/icons/icon-ellipsis.svg" alt="Ellipsis" class="activity-card__dots">
+        </div>
+
+        <div class="activity-card__data">
+          <p class="activity-card__value"><span></span>hrs</p>
+          <div class="activity-card__time">Last Week - <span></span>hrs</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="activity-card activity-card--social js-activity-card" data-card="Social">
+      <div class="activity-card__head">
+        <img src="./img/icons/icon-social.svg" alt="Icon Social" class="activity-card__img">
+      </div>
+
+      <div class="activity-card__body">
+        <div class="activity-card__info">
+          <h2 class="activity-card__title">Social</h2>
+          <img src="./img/icons/icon-ellipsis.svg" alt="Ellipsis" class="activity-card__dots">
+        </div>
+
+        <div class="activity-card__data">
+          <p class="activity-card__value"><span></span>hrs</p>
+          <div class="activity-card__time">Last Week - <span></span>hrs</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="activity-card activity-card--self js-activity-card" data-card="Self Care">
+      <div class="activity-card__head">
+        <img src="./img/icons/icon-self-care.svg" alt="Icon Self Care" class="activity-card__img">
+      </div>
+
+      <div class="activity-card__body">
+        <div class="activity-card__info">
+          <h2 class="activity-card__title">Self Care</h2>
+          <img src="./img/icons/icon-ellipsis.svg" alt="Ellipsis" class="activity-card__dots">
+        </div>
+
+        <div class="activity-card__data">
+          <p class="activity-card__value"><span></span>hrs</p>
+          <div class="activity-card__time">Last Week - <span></span>hrs</div>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<script src="./js/main.js" defer></script>
+</body>
+</html>

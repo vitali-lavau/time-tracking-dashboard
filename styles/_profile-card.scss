@@ -1,0 +1,96 @@
+@use "variables" as *;
+@use "functions" as *;
+@use "mixins" as *;
+
+.profile-card {
+  border-radius: to-rem(15);
+  background-color: $color-navy-900;
+
+  &__head {
+    @include flex-row($x: $spacing-300, $z: center);
+    padding: $spacing-400;
+    border-radius: to-rem(15);
+    background-color: $color-purple-600;
+  }
+
+  &__avatar {
+    width: to-rem(64);
+    height: to-rem(64);
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: to-rem(3) solid $color-white;
+  }
+
+  &__inner {
+    @include flex-col($x: $spacing-100);
+  }
+
+  &__desc {
+    @include text-preset-6;
+    color: $color-navy-200;
+  }
+
+  &__title {
+    @include text-preset-4;
+    color: $color-white;
+  }
+
+  &__body {
+    padding: $spacing-300 $spacing-400;
+  }
+
+  &__list {
+    @include flex-row($y: space-between);
+
+    &-item {
+      @include text-preset-5;
+      color: $color-purple-500;
+      transition: color .4s;
+      cursor: pointer;
+
+      &.active,
+      &:hover {
+        color: $color-white;
+      }
+    }
+  }
+  
+  @media (min-width: to-rem(768)) {
+
+    &__list {
+      @include flex-row($x: $spacing-100, $y: center);
+
+      &-item {
+        width: to-rem(109);
+        text-align: center;
+      }
+    }
+  }
+
+  @media (min-width: to-rem(1024)) {
+
+    &__head {
+      @include flex-col($x: $spacing-500);
+      padding-bottom: to-rem(92);
+    }
+
+    &__title {
+      max-width: to-rem(138);
+      @include text-preset-2;
+    }
+
+    &__list {
+      @include flex-col($x: to-rem(21));
+
+      &-item {
+        width: auto;
+        text-align: left;
+      }
+    }
+
+    &__body {
+      padding-top: to-rem(28);
+      padding-bottom: $spacing-400;
+    }
+  }
+}

@@ -1,0 +1,67 @@
+@use "variables" as *;
+@use "functions" as *;
+
+// Typography
+@mixin text-preset-1 {
+  font-size: to-rem(56);
+  font-weight: 300;
+  line-height: 1.17;
+}
+
+@mixin text-preset-2 {
+  font-size: to-rem(40);
+  font-weight: 300;
+  line-height: 1.17;
+}
+
+@mixin text-preset-3 {
+  font-size: to-rem(32);
+  font-weight: 300;
+  line-height: 1.18;
+}
+
+@mixin text-preset-4 {
+  font-size: to-rem(24);
+  font-weight: 300;
+  line-height: 1.16;
+}
+
+@mixin text-preset-5($x: normal) {
+  font-size: to-rem(18);
+  line-height: 1.16;
+
+  @if $x == 'normal' {
+    font-weight: 400;
+  } @else if $x == 'medium' {
+    font-weight: 500;
+  }
+}
+
+@mixin text-preset-6 {
+  font-size: to-rem(15);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+// Markup
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-row($x: 0, $y: flex-start, $z: stretch) {
+  display: flex;
+  flex-direction: row;
+  justify-content: #{$y};
+  align-items: #{$z};
+  gap: #{$x};
+}
+
+@mixin flex-col($x: 0, $y: stretch, $z: flex-start) {
+  display: flex;
+  flex-direction: column;
+  align-items: #{$y};
+  justify-content: #{$z};
+  gap: #{$x};
+}
